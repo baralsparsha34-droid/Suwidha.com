@@ -2,16 +2,19 @@
         
     <div class="footer_content flex">
         <div class="footer_list flex">
-            <li class="footer_list_item"><a href="mailto:suwidhaorg@gmail.com" class="footer_link">M</a></li>
-            <li class="footer_list_item"><a href="contact:903608485" class="footer_link">C</a></li>
-            <li class="footer_list_item"><a href="https://facebook.com" class="footer_link">F</a></li>
-            <li class="footer_list_item"><a href="https://instagram.com" class="footer_link">I</a></li>
-            <li class="footer_list_item"><a href="https://youtube.com" class="footer_link">Y</a></li>
+            <li class="footer_list_item"><a href="mailto:suwidhaorg@gmail.com" class="footer_link"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+            <li class="footer_list_item"><a href="tel:+977903608485" class="footer_link"><i class="fa-solid fa-phone" aria-hidden="true"></i></a></li>
+            <li class="footer_list_item"><a href="https://facebook.com" class="footer_link"><i class="fa fa-facebook" aria-hidden="true"></i>
+</a></li>
+            <li class="footer_list_item"><a href="https://instagram.com" class="footer_link"><i class="fa fa-instagram" aria-hidden="true"></i>
+</a></li>
+            <li class="footer_list_item"><a href="https://youtube.com" class="footer_link"><i class="fa fa-youtube" aria-hidden="true"></i>
+</a></li>
         </div>
+        <p class="copy_text">&copy; 2026 Suwidha . All rights Reserved. <br> Made in Nepal .</p>
     </div>
 
-    <p class="copy_text">&copy; 2026 Suwidha . All rights Reserved. <br> Made in Nepal .</p>
-
+    
 </footer>
 
 <script src="../script/script.js"></script>

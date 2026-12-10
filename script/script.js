@@ -79,6 +79,50 @@ function show_qna(qna_shower_selector){
     });
 }
 
+async function loadDailyNews() {
+  const newsList = document.getElementById('news_list');
+  const apiKey = 'ba1a19e22f974ee4ae2737198de8e33d';
+
+  const endpoint = 'https://newsapi.org/v2/top-headlines';
+  const params = new URLSearchParams({
+    country: 'us',
+    pageSize: 20,
+    apiKey: apiKey
+  });
+
+  try {
+    const response = await fetch(`${endpoint}?${params}`);
+    const data = await response.json();
+
+    if (data.status !== 'ok') {
+      throw new Error(data.message || 'Failed to fetch from NewsAPI');
+    }
+
+    newsList.innerHTML = '';
+
+    data.articles.forEach((article) => {
+      if (article.title === '[Removed]') return;
+
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+
+      link.href = article.url;
+      link.textContent = article.title;
+      link.target = '_blank';
+
+      li.appendChild(link);
+      newsList.appendChild(li);
+    });
+
+  } catch (error) {
+    newsList.innerHTML = '<li>Failed to load daily news.</li>';
+    console.error('Error fetching news:', error);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', loadDailyNews);
+
+
 class Mandi{
 
     #hamburger_method=()=>operatebyButton('#hamburger','click',()=>document.querySelector('.nav_list').classList.toggle('shown'));

@@ -290,7 +290,7 @@ main{
 
 .hero_button{
     height: 50px;
-    width: 200px;
+    width: 250px;
     font-size: var(--sub-text-size);
     color: var(--white-text-color);
     padding: 0.5%;
@@ -707,6 +707,24 @@ main{
     object-fit: 100%;
 }
 
+/* for info  */
+
+.info_content{
+    gap: var(--med-gap);
+}
+
+.info_div{
+    justify-content: space-between;
+}
+
+.news_div{
+    gap: var(--med-gap);
+}
+
+#news_list li{
+    margin-bottom: 15px;
+}
+
 /* for about  */
 
 .about_content{
@@ -766,18 +784,26 @@ main{
     height: 15vh;
     justify-content: center;
     align-items: center;
+    padding: 10px;
 
+}
+
+.footer_content{
+    width: 100%;
+    gap: var(--med-gap);
 }
 
 .footer_list{
     height: 30px;
-    width: 100%;
+    width: 50%;
     justify-content: space-around;
     align-items: center;
+    gap: var(--norm-gap);
    
 }
 
 .footer_link{
+    font-size: var(--norm-text-size);
     color: var(--white-text-color);
     text-decoration: none;
 }

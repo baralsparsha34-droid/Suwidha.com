@@ -11,8 +11,8 @@
         </div>
 
         <div class="hero_button_div flex col">
-            <button class="hero_button cursor shadow_hover"><p>Get Started</p></button>
-            <button class="hero_button cursor shadow_hover"><p>Earn with US</p></button>
+            <button class="hero_button cursor shadow_hover" onclick="window.open('software.php','_self')"><p>Get Started <i class="fa-solid fa-arrow-right"></i></p></button>
+            <button class="hero_button cursor shadow_hover" onclick="window.open('about.php','_self')"><p>About US <i class="fa-solid fa-book-open"></i> </p></button>
         </div>
 
     </div>
