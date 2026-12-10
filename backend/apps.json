@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Ajio",
+    "img": "../images/Apps/Ajio.jpg",
+    "web": "https://www.ajio.com",
+    "type": "clothes"
+  },
+  {
+    "name": "bigbasket",
+    "img": "../images/Apps/bigbasket.jpg",
+    "web": "https://www.bigbasket.com",
+    "type": "services"
+  },
+  {
+    "name": "Daraz",
+    "img": "../images/Apps/Daraz.jpg",
+    "web": "https://www.daraz.com.np",
+    "type": "services"
+  },
+  {
+    "name": "flipkart",
+    "img": "../images/Apps/flipkart.jpg",
+    "web": "https://www.flipkart.com",
+    "type": "services"
+  },
+  {
+    "name": "foodmandu",
+    "img": "../images/Apps/foodmandu.jpg",
+    "web": "https://foodmandu.com",
+    "type": "food"
+  },
+  {
+    "name": "hamrobazaar",
+    "img": "../images/Apps/hamrobazaar.jpg",
+    "web": "https://hamrobazaar.com",
+    "type": "services"
+  },
+  {
+    "name": "khaadi",
+    "img": "../images/Apps/khaadi.jpg",
+    "web": "https://www.khaadi.com",
+    "type": "clothes"
+  },
+  {
+    "name": "lenskart",
+    "img": "../images/Apps/lenskart.jpg",
+    "web": "https://www.lenskart.com",
+    "type": "services"
+  },
+  {
+    "name": "meesho",
+    "img": "../images/Apps/meesho.jpg",
+    "web": "https://www.meesho.com",
+    "type": "services"
+  },
+  {
+    "name": "myntra",
+    "img": "../images/Apps/myntra.jpg",
+    "web": "https://www.myntra.com",
+    "type": "clothes"
+  },
+  {
+    "name": "olacabs",
+    "img": "../images/Apps/olacabs.jpg",
+    "web": "https://www.olacabs.com",
+    "type": "transportation"
+  },
+  {
+    "name": "rapido",
+    "img": "../images/Apps/rapido.jpg",
+    "web": "https://www.rapido.bike",
+    "type": "transportation"
+  },
+  {
+    "name": "swiggy",
+    "img": "../images/Apps/swiggy.jpg",
+    "web": "https://www.swiggy.com",
+    "type": "food"
+  },
+  {
+    "name": "indrive",
+    "img": "../images/Apps/indrive.jpg",
+    "web": "https://www.indrive.com",
+    "type": "transportation"
+  }
+]

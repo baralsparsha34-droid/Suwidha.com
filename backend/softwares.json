@@ -1,0 +1,39 @@
+[
+    {
+        "name":"Bar Graph",
+        "web":"../templates/graph.php",
+        "img":"../images/softwares/graph.jpg",
+        "desc":""
+    },
+    {
+        "name":"Maths system app (Download)",
+        "file":"math.exe",
+        "img":"../images/softwares/maths_system.jpg",
+        "desc":""
+    },
+    {
+        "name":"Todo system app (Download)",
+        "file":"todo.exe",
+        "img":"../images/softwares/todo_system.jpg",
+        "desc":""
+    }, 
+    {
+        "name":"Todo",
+        "web":"../templates/todo.php",
+        "img":"../images/softwares/todo.jpg",
+        "desc":""
+    },
+    {
+        "name":"Calculator",
+        "web":"../templates/calculator.php",
+        "img":"../images/softwares/calculator.jpg",
+        "desc":""
+    },
+    {
+        "name":"Calender",
+        "web":"../templates/calender.php",
+        "img":"../images/softwares/calender.jpg",
+        "desc":""
+    }
+    
+]
