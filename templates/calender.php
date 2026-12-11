@@ -8,7 +8,7 @@
                 <img src="../images/calenders/baisakh.png" alt="Baiskah Calender" class="calender">
                 <img src="../images/calenders/jestha.png" alt="" class="calender">
                 <img src="../images/calenders/ashar.png" alt="" class="calender">
-                <img src="../images/calenders/shrawn.png" alt="" class="calender">
+                <img src="../images/calenders/shrawan.png" alt="" class="calender">
                 <img src="../images/calenders/bhadra.png" alt="" class="calender">
                 <img src="../images/calenders/ashoj.png" alt="" class="calender">
                 <img src="../images/calenders/kartik.png" alt="" class="calender">

@@ -7,13 +7,13 @@
     },
     {
         "name":"Maths system app (Download)",
-        "file":"maths.exe",
+        "file":"./maths.exe",
         "img":"../images/softwares/maths_system.jpg",
         "desc":""
     },
     {
         "name":"Todo system app (Download)",
-        "file":"todo.exe",
+        "file":"./todo.exe",
         "img":"../images/softwares/todo_system.jpg",
         "desc":""
     }, 
