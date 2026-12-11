@@ -170,7 +170,7 @@
                     '
                     <div class="software  flex col" >    
                         <div class="software_text">'.$Data->name.'</div>
-                        <a href="files/doc_123.pdf" download="Invoice.pdf"><img class="software_img" alt =" '.$Data->name.' " src="'.$Data->img.'"></img>  </a>
+                        <a href="files/doc_123.pdf" download="'.$Data->file.'"><img class="software_img" alt =" '.$Data->name.' " src="'.$Data->img.'"></img>  </a>
                         <p class="software_desc">'.$Data->desc.'</p>
                     </div>
                     '
