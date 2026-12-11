@@ -6,6 +6,3 @@ CREATE TABLE IF NOT EXISTS tasks (
     task_status VARCHAR(20) NOT NULL DEFAULT 'pending'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-INSERT INTO tasks (task_id, task_name, task_status) VALUES
-('TSK-101', 'Design database schema', 'done'),
-('TSK-102', 'Connect JS dataset to PHP', 'pending');

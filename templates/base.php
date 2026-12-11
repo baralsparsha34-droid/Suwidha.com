@@ -1,6 +1,19 @@
 <?php 
     session_start();
 
+
+    $host = "infinityfree.com";
+    $pass = "Suwidhafree2083";   
+    $user = "if0_43665278";
+    $db   = "if0_43665278_suwidha_db";
+    
+    $conn = mysqli_connect($host, $user, $pass, $db);
+
+    if (!$conn) {
+        die("Connection failed: " . mysqli_connect_error());
+    }
+
+
     function prevent_resubmission(){
         header("Location: " . $_SERVER['PHP_SELF']);
     };
